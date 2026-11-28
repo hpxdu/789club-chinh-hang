@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hpxdu.github.io/789club-chinh-hang/sitemap.xml
