@@ -1,11 +1,10 @@
-# 789CLUB Chính Hãng (789Club Com) — Cổng Thông Tin & Tải App 2026
+# Danh Mục Tài Nguyên Tham Khảo Web #05 (2026)
 
-Hệ thống tài liệu tra cứu 789CLUB chính hãng năm 2026, tổng hợp đường dẫn truy cập, hướng dẫn đăng ký, nạp rút tiền, cài đặt ứng dụng và đánh giá khách quan cho người mới.
+Danh mục liên kết tài nguyên tra cứu và hướng dẫn trực tuyến #05, cập nhật tháng 11/2026.
 
-- **Trang GitHub Pages:** https://hpxdu.github.io/789club-chinh-hang/
+## Liên kết nguồn
 
-## Liên kết tra cứu 789CLUB 2026
-
-- [789CLUB Chính Hãng (Official Hub)](https://glyde-gg.com/) — Trang chủ thông tin 789Club Com: link vào chính chủ, đăng ký và nạp rút.
-- [Tải 789CLUB APK/iOS & Link Mới (Funnel)](https://laticecomedy.com/) — Cập nhật link mới 789Club, tải app di động và khôi phục mật khẩu.
-- [Review 789CLUB Có Uy Tín Không? (User Intent)](https://candcsporthorses.com/) — Giải đáp 789Club là gì, nhận diện giả mạo và hướng dẫn người mới.
+- [789CLUB chính hãng](https://glyde-gg.com/) — Trang chủ tổng hợp thông tin chính chủ, hướng dẫn đăng ký và nạp rút an toàn.
+- [tải 789CLUB](https://laticecomedy.com/) — Cập nhật đường dẫn mới, tải ứng dụng APK/iOS và khôi phục mật khẩu.
+- [review 789CLUB](https://candcsporthorses.com/) — Đánh giá uy tín, nhận diện trang giả mạo và hướng dẫn cho người mới.
+- [link vào 789CLUB](https://glyde-gg.com/link-vao-789club) — Hướng dẫn kiểm tra đường dẫn truy cập hợp lệ.
